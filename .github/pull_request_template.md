@@ -66,6 +66,13 @@ Delete whichever remaining lines do not apply.
      Keep ONE of the next two lines and delete the other. -->
 - [ ] Adversarial review run and findings addressed ([when & how](https://github.com/giftify-tech/giftify-agent-docs/blob/main/coding-guidelines/guides/adversarial-review.md))
 - [ ] Adversarial review not required — this change is neither risky nor complex
+<!-- Data access paths: does this change make the database do materially more work to find rows
+     (new filter, search, sort, lookup or predicate; a column meant to be looked up; a changed query
+     shape; a dropped index; a lookup run much more often)? Test and evidence:
+     coding-guidelines/guides/data-access-paths.md. Keep ONE of the next two lines and delete the
+     other; a pending plan keeps the first line unticked. -->
+- [ ] Data access paths checked — the guide's required evidence (table, serving index, plans) recorded under Changes ([when & how](https://github.com/giftify-tech/giftify-agent-docs/blob/main/coding-guidelines/guides/data-access-paths.md))
+- [ ] No new or changed data access paths — nothing on the guide's "yes" list (point lookups by key and bounded tables are exempt)
 - [ ] I have added tests that prove my fix is effective or that my feature works.
 - [ ] I have added tests to cover edge cases.
 - [ ] All new and existing tests passed.
