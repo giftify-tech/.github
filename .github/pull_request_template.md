@@ -46,7 +46,7 @@ Delete whichever remaining lines do not apply.
 - **Migrations**: <!-- migration names; anything beyond a standard `php artisan migrate`? -->
 - **Seeders / commands**: <!-- exact copy-pasteable commands, in order, incl. prompts and answers -->
 - **Env vars**: <!-- KEY=example value + which environments -->
-- **Cross-repo order**: <!-- e.g. deploy giftify-back-office#470 BEFORE this -->
+- **Cross-repo prerequisites**: <!-- link required companion PRs and say what they provide; verify inclusion at the ITT cut, not per-app deploy order -->
 - **Risks / rollback**: <!-- what could break, how to verify it works, how to undo -->
 - **Owner**: <!-- @github-handle who must be present/reachable when this is released -->
 
